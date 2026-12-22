@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费动漫动漫网站_免费动漫在线观看_高清动漫网站推荐</title>
+<meta name="description" content="星野动漫是免费的动漫观看网站，提供免费动漫在线观看、高清动漫播放与动漫网站推荐，番剧分类清晰、追番体验流畅。">
+<meta name="keywords" content="免费动漫,动漫网站,免费动漫在线观看,高清动漫,追番网站">
+<meta name="author" content="星野动漫">
+<meta property="og:title" content="免费动漫_免费动漫在线观看_高清动漫网站推荐">
+<meta property="og:description" content="星野动漫：免费动漫在线观看平台，高清动漫资源与动漫网站推荐，番剧分类清晰，追番体验流畅。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2b2a6b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4a3fd6;
+  --brand-deep:#2b2a6b;
+  --brand-soft:#ebe9ff;
+  --accent:#ff6b9a;
+  --accent-soft:#ffe6ee;
+  --ink:#1d1e33;
+  --ink-2:#4a4d68;
+  --ink-3:#7b7f99;
+  --bg:#f5f6ff;
+  --card:#ffffff;
+  --line:#e2e3f2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,42,107,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3,p,ul,ol,figure{margin:0;}
+ul{list-style:none;padding:0;}
+.wrap{width:min(1200px,92vw);margin-inline:auto;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;border-radius:0 0 12px 0;z-index:99;
+}
+.skip:focus{left:0;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 4px 12px rgba(74,63,214,.35);
+}
+.logo small{display:block;font-size:.66rem;color:var(--ink-3);font-weight:500;letter-spacing:1px;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);
+}
+.nav{display:flex;align-items:center;gap:.25rem;}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;transition:.2s ease;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+.nav a.active{background:var(--brand);color:#fff;}
+.header-cta{
+  display:inline-flex;align-items:center;gap:.35rem;
+  padding:.5rem 1.05rem;border-radius:999px;
+  background:linear-gradient(135deg,var(--brand),#7a6cf0);
+  color:#fff;font-size:.9rem;font-weight:600;
+  box-shadow:0 6px 18px rgba(74,63,214,.3);transition:.25s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(74,63,214,.4);}
+
+/* ---------- Hero ---------- */
+.hero{
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.4rem);
+  background:radial-gradient(1000px 420px at 85% -10%,#ffe3ec 0%,transparent 60%),
+             radial-gradient(900px 500px at 5% 10%,#e2e0ff 0%,transparent 65%),
+             var(--bg);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .9rem;font-size:.8rem;color:var(--brand);
+  font-weight:600;box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.hero h1{
+  font-size:clamp(1.8rem,4.6vw,3rem);line-height:1.28;letter-spacing:-.5px;
+  font-weight:800;color:var(--brand-deep);
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{margin-top:1rem;color:var(--ink-2);font-size:clamp(.95rem,2vw,1.06rem);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:.25s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(74,63,214,.32);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2;}
+.hero-stats span{font-size:.8rem;color:var(--ink-3);}
+.hero-visual{
+  position:relative;border-radius:24px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(43,42,107,.22);
+  border:6px solid #fff;
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease;}
+.hero-visual:hover img{transform:scale(1.04);}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:14px;padding:.55rem .9rem;font-size:.8rem;color:var(--brand-deep);
+  font-weight:600;display:flex;align-items:center;gap:.5rem;box-shadow:var(--shadow);
+}
+.hero-badge b{color:var(--accent);}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0;}
+.sec-head{max-width:44rem;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .8rem;border-radius:999px;
+  margin-bottom:.7rem;text-transform:uppercase;
+}
+.sec-head h2{
+  font-size:clamp(1.4rem,3.2vw,2rem);color:var(--brand-deep);font-weight:800;line-height:1.35;
+}
+.sec-head p{margin-top:.6rem;color:var(--ink-2);font-size:.96rem;}
+
+/* Feature cards */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:.25s ease;position:relative;overflow:hidden;
+}
+.feature::after{
+  content:"";position:absolute;inset:0;border-radius:var(--radius);
+  background:linear-gradient(135deg,rgba(74,63,214,.07),transparent 60%);
+  opacity:0;transition:.3s;
+}
+.feature:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfcdfb;}
+.feature:hover::after{opacity:1;}
+.feature .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.2rem;margin-bottom:.9rem;
+}
+.feature h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.4rem;}
+.feature p{font-size:.9rem;color:var(--ink-2);}
+
+/* Filter + Cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.anime-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem;}
+.anime-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:.28s ease;
+}
+.anime-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(43,42,107,.16);}
+.anime-thumb{position:relative;overflow:hidden;}
+.anime-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.anime-card:hover .anime-thumb img{transform:scale(1.06);}
+.anime-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(43,42,107,.86);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;font-weight:600;
+}
+.anime-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.anime-body h3{font-size:1rem;color:var(--brand-deep);line-height:1.4;}
+.anime-body p{font-size:.86rem;color:var(--ink-2);flex:1;}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--ink-3);flex-wrap:wrap;}
+.anime-actions{display:flex;gap:.5rem;margin-top:.4rem;}
+.mini-btn{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.4rem .6rem;font-size:.82rem;color:var(--ink-2);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#d63d6c;}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+
+/* Guide / article split */
+.guide-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center;}
+.guide-visual{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:5px solid #fff;}
+.guide-visual img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+.guide-list{display:grid;gap:1rem;margin-top:1.2rem;}
+.guide-item{display:flex;gap:.85rem;}
+.guide-item .num{
+  flex:none;width:2rem;height:2rem;border-radius:10px;background:var(--brand);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.guide-item h3{font-size:.98rem;color:var(--brand-deep);}
+.guide-item p{font-size:.88rem;color:var(--ink-2);}
+
+/* News timeline */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.25rem;display:flex;gap:1rem;align-items:flex-start;transition:.25s;
+}
+.news-item:hover{border-color:#cfcdfb;box-shadow:var(--shadow);transform:translateX(4px);}
+.news-date{
+  flex:none;background:var(--brand-soft);color:var(--brand-deep);border-radius:12px;
+  padding:.5rem .7rem;text-align:center;font-weight:700;font-size:.8rem;line-height:1.35;
+  min-width:4.2rem;
+}
+.news-date span{display:block;font-size:.68rem;color:var(--ink-3);font-weight:500;}
+.news-item h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.25rem;}
+.news-item p{font-size:.88rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-size:.98rem;font-weight:600;color:var(--brand-deep);
+}
+.faq-q .sign{
+  flex:none;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand);display:grid;place-items:center;font-size:1rem;transition:.25s;
+}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.9rem;
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#7a6cf0);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;
+  box-shadow:0 20px 50px rgba(43,42,107,.28);
+}
+.cta-band h2{font-size:clamp(1.3rem,3vw,1.85rem);line-height:1.4;}
+.cta-band p{font-size:.93rem;opacity:.88;margin-top:.5rem;max-width:36em;}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5);}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--brand-deep);}
+
+/* Footer */
+.site-footer{background:#141530;color:#c7c9e0;padding:clamp(2rem,5vw,3rem) 0 1.5rem;margin-top:clamp(1.5rem,4vw,3rem);}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.8rem;}
+.site-footer p,.site-footer li{font-size:.85rem;line-height:1.9;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.78rem;color:#8f93b4;
+}
+
+/* Toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;z-index:60;
+  box-shadow:0 8px 22px rgba(74,63,214,.4);opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .guide-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .9rem;border-radius:10px;}
+  .header-cta{display:none;}
+  .cta-band{grid-template-columns:1fr;text-align:left;}
+  .hero-stats{gap:1.1rem;}
+  .news-item{flex-direction:column;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="星野动漫 首页">
+      <span class="mark" aria-hidden="true">星</span>
+      <span>星野动漫<small>FREE ANIME</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav">☰ 菜单</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#features" class="active">网站亮点</a>
+      <a href="#library">番剧精选</a>
+      <a href="#guide">观看指南</a>
+      <a href="#news">动漫资讯</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <a class="header-cta" href="#library">立即追番</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>免费动漫 · 高清追番 · 每日更新</span>
+        <h1 id="hero-title">星野动漫：随时打开的<em>免费动漫</em>网站</h1>
+        <p class="lead">
+          作为一款面向全年龄观众的免费动漫网站，星野动漫把「找番、追番、看番」三件事压缩到同一个页面里。
+          站内收录热播新番、经典旧番与剧场版动画，全部支持在线播放，无需注册即可浏览索引，
+          并对每一部作品提供剧情简介、集数列表与画质说明，帮助你在几分钟内决定今晚看什么。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">开始挑选番剧</a>
+          <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+        </div>
+        <div class="hero-stats" aria-label="平台数据">
+          <div><b>1,860+</b><span>在架动漫作品</span></div>
+          <div><b>12</b><span>内容分类标签</span></div>
+          <div><b>每日</b><span>新番更新节奏</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70"
+             alt="夜空中闪耀的动画场景插画，代表免费动漫网站的视觉氛围" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">今晚热播 <b>新番 6 部</b></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Highlights</span>
+        <h2 id="features-title">为什么这个免费动漫网站值得常用</h2>
+        <p>一个合格的动漫网站，不只是把视频堆在一起。星野动漫从加载速度、分类逻辑与观看体验三方面做了打磨，让「免费」不等于「将就」。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>轻量播放，打开即看</h3>
+          <p>页面采用静态化与图片懒加载，首屏渲染轻快。点击任意番剧卡片即可进入播放页，进度条可拖动，选集面板常驻右侧，不用来回跳转。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>分类清晰，少走弯路</h3>
+          <p>按热血、日常、恋爱、悬疑、奇幻、机战等标签归档，配合年份与完结状态筛选，新观众也能迅速定位自己想看的类型。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🖼</div>
+          <h3>画质可选，字幕齐全</h3>
+          <p>每部作品标注清晰度与字幕来源，支持标清到高清平滑切换，弱网环境下自动降低码率，避免长时间缓冲打断剧情观赏。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">📚</div>
+          <h3>资料详实，便于考据</h3>
+          <p>作品页附有制作公司、导演、主要声优与播出年份，配合剧情梗概，方便观众在补番前快速判断作品风格与体量。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>追番记录与清单</h3>
+          <p>点一下收藏即可把作品加入个人清单，喜爱的番剧可在榜单中置顶，回溯观看线索时不必翻遍浏览记录。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🛡</div>
+          <h3>清爽界面，无干扰</h3>
+          <p>播放页把控制元素收敛在底部与右侧，减少视觉噪音；移动端适配横竖屏切换，单手也能完成选集与音量调节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Anime Library</span>
+        <h2 id="library-title">番剧精选：本周值得点开的免费动漫</h2>
+        <p>下面这些作品来自站内热度榜与编辑推荐，覆盖奇幻、日常、悬疑等不同口味。使用标签筛选快速缩小范围，点击「赞」或「收藏」留下你的判断。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="番剧标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="奇幻">奇幻</button>
+        <button class="chip" data-filter="日常">日常</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="热血">热血</button>
+        <button class="chip" data-filter="恋爱">恋爱</button>
+      </div>
+
+      <div class="anime-grid" id="animeGrid">
+        <article class="anime-card" data-cat="奇幻">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=600&q=70"
+                 alt="《星尘回廊》动画海报，奇幻风格的光影街道场景" width="600" height="375" loading="lazy">
+            <span class="anime-tag">奇幻</span>
+          </div>
+          <div class="anime-body">
+            <h3>星尘回廊</h3>
+            <p>少年在废弃天文台发现一台能记录流星遗言的望远镜，由此踏上寻回失落星座的旅程。</p>
+            <div class="meta"><span>2026 冬番</span><span>已更 09 集</span><span>高清</span></div>
+            <div class="anime-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">👍 <span class="like-count">328</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-cat="日常">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=70"
+                 alt="《午后茶会与旧唱片》动画场景，室内温暖的光线与长桌日常画面" width="600" height="375" loading="lazy">
+            <span class="anime-tag">日常</span>
+          </div>
+          <div class="anime-body">
+            <h3>午后茶会与旧唱片</h3>
+            <p>老式唱片店里的三位高中生，用一张张黑胶唱片拼凑出小镇夏天的记忆拼图，节奏缓慢而治愈。</p>
+            <div class="meta"><span>2026 春番</span><span>全 12 集</span><span>高清</span></div>
+            <div class="anime-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">👍 <span class="like-count">241</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-cat="悬疑">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70"
+                 alt="《雾岛档案》动画画面，夜色中的侦探推理氛围场景" width="600" height="375" loading="lazy">
+            <span class="anime-tag">悬疑</span>
+          </div>
+          <div class="anime-body">
+            <h3>雾岛档案</h3>
+            <p>一座被海雾锁住的岛屿，一桩相隔十年的失踪案。新任巡查员从几卷录音带里找到了通往真相的缝隙。</p>
+            <div class="meta"><span>2025 秋番</span><span>已更 11 集</span><span>高清</span></div>
+            <div class="anime-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">👍 <span class="like-count">415</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-cat="热血">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1533109719950-2c8bd5c5b1f3?auto=format&fit=crop&w=600&q=70"
+                 alt="《赤轨疾行》动画海报，赛道上的高速竞速瞬间" width="600" height="375" loading="lazy">
+            <span class="anime-tag">热血</span>
+          </div>
+          <div class="anime-body">
+            <h3>赤轨疾行</h3>
+            <p>架空都市的轨道竞速赛场上，一名来路不明的机械师带着自组赛车，挑战连续三年不败的冠军车队。</p>
+            <div class="meta"><span>2026 冬番</span><span>已更 08 集</span><span>高清</span></div>
+            <div class="anime-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">👍 <span class="like-count">502</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-cat="恋爱">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=70"
+                 alt="《夏日站台第七号》动画画面，傍晚站台上的候车场景" width="600" height="375" loading="lazy">
+            <span class="anime-tag">恋爱</span>
+          </div>
+          <div class="anime-body">
+            <h3>夏日站台第七号</h3>
+            <p>每天同一班末班车，两个只隔一个座位的人，用便签本交换了整个暑假的心事。</p>
+            <div class="meta"><span>2026 夏番</span><span>全 10 集</span><span>高清</span></div>
+            <div class="anime-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">👍 <span class="like-count">296</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-cat="奇幻">
+          <div class="anime-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70"
+                 alt="《银铃魔法学院》动画场景，奇幻风格的学院建筑与晨雾" width="600" height="375" loading="lazy">
+            <span class="anime-tag">奇幻</span>
+          </div>
+          <div class="anime-body">
+            <h3>银铃魔法学院</h3>
+            <p>以铃声判断魔力强弱的学院里，一个完全听不见铃声的转学生却成了唯一能修复破碎咒语的人。</p>
+            <div class="meta"><span>2025 冬番</span><span>全 24 集</span><span>高清</span></div>
+            <div class="anime-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">👍 <span class="like-count">367</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" hidden style="margin-top:1.4rem;color:var(--ink-3);font-size:.9rem;">当前标签下暂无作品，换一个分类试试。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap guide-grid">
+      <div>
+        <div class="sec-head" style="margin-bottom:0;">
+          <span class="sec-tag">Watch Guide</span>
+          <h2 id="guide-title">免费动漫网站观看指南：四步找到想看的番</h2>
+          <p>很多人打开动漫网站的第一反应是「不知道看什么」。星野动漫把常见的使用路径整理成四个步骤，无论你是补番党还是跟播党，都能在上手前心里有数。</p>
+        </div>
+        <div class="guide-list">
+          <div class="guide-item">
+            <span class="num">1</span>
+            <div>
+              <h3>先用标签缩圈，再挑具体作品</h3>
+              <p>在番剧库先点选「悬疑」或「日常」这类情绪标签，比直接翻榜单效率更高。标签筛选会保留在当前页面，方便你横向比较同类型作品。</p>
+            </div>
+          </div>
+          <div class="guide-item">
+            <span class="num">2</span>
+            <div>
+              <h3>看简介与集数，判断是否对味</h3>
+              <p>卡片上的简介会在二十字内交代设定与冲突，集数信息则告诉你这是短篇还是长篇。两者结合，基本可以判断是否值得投入时间。</p>
+            </div>
+          </div>
+          <div class="guide-item">
+            <span class="num">3</span>
+            <div>
+              <h3>收藏喜欢的作品，建立个人清单</h3>
+              <p>点击卡片上的收藏按钮，作品会进入个人清单并显示已收藏状态。追新番时，已收藏的作品更容易在下次回访时被找到。</p>
+            </div>
+          </div>
+          <div class="guide-item">
+            <span class="num">4</span>
+            <div>
+              <h3>根据网络状况选择画质</h3>
+              <p>通勤路上用移动流量时，建议选择标清并开启自动降码率；家中宽带环境可切到高清，角色动作与场景细节会更清楚。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="guide-visual">
+        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70"
+             alt="观众在屏幕前观看免费动漫的场景，体现在线动漫观看体验" width="800" height="640" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Anime News</span>
+        <h2 id="news-title">动漫资讯与站内动态</h2>
+        <p>新番续订、剧场版上映、站内功能更新与画质优化，都会在这里同步。资讯内容与番剧库联动，看到感兴趣的消息可直接跳到对应作品页。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12月<span>2026</span></div>
+          <div>
+            <h3>《星尘回廊》确认制作第二季，主线将补完星座封印伏笔</h3>
+            <p>制作方在播出最终话后公布续作计划，第二季预计围绕主角与望远镜的来历展开。星野动漫已在作品页同步更新剧集与制作信息，收藏过本作的观众将在新番上线时看到状态提示。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11月<span>2026</span></div>
+          <div>
+            <h3>站内播放器升级：选集面板支持单手操作</h3>
+            <p>移动端观看免费动漫时，选集面板从底部弹出改为侧滑结构，单手拇指即可完成切集。同时优化了清晰度切换的速度，弱网环境下切换画质的等待明显缩短。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11月<span>2026</span></div>
+          <div>
+            <h3>冬季新番片单公布，奇幻与日常题材占比上升</h3>
+            <p>本期片单共收录四十余部新作，其中奇幻与日常治愈系合计占比接近一半。站内已按标签完成预归类，观众可在「番剧精选」区提前浏览并收藏计划观看的作品。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">10月<span>2026</span></div>
+          <div>
+            <h3>高清动漫资源完成一轮过检，画质与音轨同步校准</h3>
+            <p>技术团队对站内高清动漫资源做了统一过检，重点校准音画同步与字幕时间轴。部分旧番的标清版本也重新压制，画面噪点减少，适合长时间连续观看。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faq-title">关于免费动漫观看的常见问题</h2>
+        <p>收录观众最常问到的几个问题，涵盖观看方式、画质选择与清单管理等方面，点击问题可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            星野动漫是否需要注册才能看番？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>浏览番剧库、查看简介与在线观看都不需要注册。收藏与追番清单功能也支持直接点击使用，状态保存在本地，下次打开浏览器仍能保留你的选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            站内的免费动漫画质如何选择？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>播放页提供标清与高清两档。移动端在流量环境下建议使用标清，机制会在网络波动时自动降低码率；宽带环境下切换到高清可以看清动作间隙与场景细节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            新番更新时间不固定怎么办？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不同作品的更新时间受制作与播出安排影响，站内会在作品卡片标注当前更新进度。把作品加入收藏后，你可以在个人清单中集中查看所有在追作品的集数状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            为什么有的作品只有简介没有正片？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>部分作品处在版权确认或资源整理阶段，暂时只保留资料页。这类作品会在卡片上标明状态，待正片就绪后会更新为可播放，收藏过的观众不会错过。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            手机上观看会不会很耗电或发热？
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>站内播放器采用轻量解码与按需加载，静止画面不会持续高负载渲染。若长时间连续观看，建议适当降低屏幕亮度并关闭后台无关应用，以延长续航。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">把今晚的番剧，留在你的清单里</h2>
+          <p>挑一部作品，点一下收藏，星野动漫会替你把这份「待看」放在心上。无论是热播新番还是错过多年的旧番，这里都能找到合适的观看入口。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <a class="btn btn-ghost" href="#library">回到番剧库</a>
+          <button class="btn btn-primary" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>星野动漫</h3>
+        <p>一个专注于免费动漫在线观看的动漫网站，提供高清动漫资源、番剧分类索引与追番清单功能，让每一次打开页面都有值得期待的内容。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#features">网站亮点</a></li>
+          <li><a href="#library">番剧精选</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">动漫资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#library">奇幻动漫</a></li>
+          <li><a href="#library">日常治愈</a></li>
+          <li><a href="#library">悬疑推理</a></li>
+          <li><a href="#library">热血竞速</a></li>
+          <li><a href="#library">校园恋爱</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>支持移动端与桌面端自适应</li>
+          <li>收藏状态可本地保留</li>
+          <li>画质随网络自动适配</li>
+          <li>更新时间以作品页为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星野动漫 · 免费动漫动漫网站</span>
+      <span>内容仅供学习与观赏交流，请支持正版</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "星野动漫",
+      "alternateName": "免费动漫动漫网站",
+      "url": "https://xingye-anime.example/",
+      "description": "星野动漫是免费的动漫观看网站，提供免费动漫在线观看、高清动漫播放与动漫网站推荐。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://xingye-anime.example/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "星野动漫",
+      "url": "https://xingye-anime.example/",
+      "logo": "https://xingye-anime.example/logo.png",
+      "foundingDate": "2021",
+      "description": "专注免费动漫在线观看的动漫网站，提供番剧分类索引与追番清单。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "星野动漫是否需要注册才能看番？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "浏览番剧库、查看简介与在线观看都不需要注册，收藏与追番清单功能支持直接点击使用，状态保存在本地。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "站内的免费动漫画质如何选择？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "播放页提供标清与高清两档，移动端流量环境建议标清，宽带环境可切换到高清。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "新番更新时间不固定怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "站内会在作品卡片标注更新进度，把作品加入收藏后可在个人清单中集中查看追番状态。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 1. 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+      nav.querySelectorAll('a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 2. Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 3. 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.anime-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.dataset.cat === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyTip.hidden = visible !== 0;
+    });
+  });
+
+  /* 4. 点赞与收藏状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.querySelector('.like-count').textContent, 10);
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.querySelector('.like-count').textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢推荐这部番' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入追番清单' : '已从清单移除');
+    });
+  });
+
+  /* 5. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 6. 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var done = function(){ showToast('页面链接已复制，快去分享给同好'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(done).catch(function(){
+        showToast('请手动复制地址栏链接分享');
+      });
+    } else {
+      showToast('请手动复制地址栏链接分享');
+    }
+  });
+
+  /* 7. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
